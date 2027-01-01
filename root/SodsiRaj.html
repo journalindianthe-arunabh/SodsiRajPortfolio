@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sodsi Raj | Professional Portfolio</title>
+
+<meta name="description" content="Portfolio of Sodsi Raj - Strategic Communication, Political Communication, Journalism and Research.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #faf9ff;
+    --bg2: #f0edfa;
+    --card: #ffffff;
+    --text: #302b42;
+    --muted: #777187;
+    --accent: #9583c9;
+    --accent2: #715ca9;
+    --line: #e5dff2;
+    --radius: 14px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: auto;
+}
+
+section {
+    padding: 90px 0;
+}
+
+.eyebrow {
+    color: var(--accent2);
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    font-size: .75rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin-bottom: 14px;
+}
+
+.section-sub {
+    color: var(--muted);
+    max-width: 640px;
+    margin-bottom: 46px;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    background: rgba(250,249,255,.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 68px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    font-size: .85rem;
+}
+
+.nav-links a {
+    color: var(--muted);
+    transition: .25s;
+}
+
+.nav-links a:hover {
+    color: var(--accent2);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+    background:
+    radial-gradient(circle at 80% 20%,rgba(149,131,201,.15),transparent 45%),
+    var(--bg);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(2.4rem,6vw,4.4rem);
+    margin-bottom: 18px;
+}
+
+.hero h1 em {
+    color: var(--accent2);
+    font-style: normal;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 1.08rem;
+    max-width: 560px;
+    margin-bottom: 32px;
+}
+
+.btns {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 28px;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: .92rem;
+    transition: .25s;
+    border: 1px solid var(--accent);
+    display: inline-block;
+}
+
+.btn.primary {
+    background: var(--accent);
+    color: white;
+}
+
+.btn.primary:hover {
+    background: var(--accent2);
+}
+
+.btn.ghost {
+    color: var(--accent2);
+}
+
+.btn.ghost:hover {
+    background: var(--bg2);
+}
+
+/* PROFILE PHOTO */
+
+.photo {
+    aspect-ratio: 4/5;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--card);
+    position: relative;
+    overflow: hidden;
+    max-height: 490px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-fallback {
+    display: none;
+    padding: 20px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.photo.photo-missing .photo-fallback {
+    display: block;
+}
+
+/* STATS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+    margin-top: 70px;
+}
+
+.stat {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+    text-align: center;
+}
+
+.stat b {
+    display: block;
+    font-family: 'Playfair Display',serif;
+    font-size: 2rem;
+    color: var(--accent2);
+}
+
+.stat span {
+    color: var(--muted);
+    font-size: .82rem;
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--bg2);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 50px;
+}
+
+.about p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    padding: 7px 16px;
+    border: 1px solid var(--line);
+    border-radius: 50px;
+    font-size: .8rem;
+    color: var(--muted);
+    background: white;
+}
+
+.box {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px;
+}
+
+.box h3 {
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+    color: var(--accent2);
+}
+
+/* EXPERTISE */
+
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+}
+
+.card .ico {
+    font-size: 1.7rem;
+    margin-bottom: 14px;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+/* EXPERIENCE */
+
+.exp {
+    background: var(--bg2);
+}
+
+.timeline {
+    position: relative;
+    padding-left: 30px;
+    border-left: 2px solid var(--line);
+}
+
+.job {
+    position: relative;
+    margin-bottom: 38px;
+}
+
+.job::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 8px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.job .date {
+    color: var(--accent2);
+    font-size: .8rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.job h3 {
+    font-size: 1.25rem;
+    margin: 4px 0;
+}
+
+.job .org {
+    color: var(--accent2);
+    font-size: .95rem;
+    margin-bottom: 10px;
+}
+
+.job ul {
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: .93rem;
+}
+
+.job li {
+    margin-bottom: 5px;
+}
+
+/* PROJECTS */
+
+.work {
+    background: var(--bg);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    cursor: pointer;
+    transition: .35s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
+}
+
+.project-cover {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    background: #eeeaf6;
+}
+
+.project-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: .5s;
+}
+
+.project-card:hover .project-cover img {
+    transform: scale(1.04);
+}
+
+.project-body {
+    padding: 20px;
+}
+
+.project-body h3 {
+    font-size: 1.15rem;
+    color: var(--text);
+}
+
+/* GALLERY - PHOTOS ONLY */
+
+.gallery-modal {
+    position: fixed;
+    inset: 0;
+    background: #faf9ff;
+    z-index: 500;
+    display: none;
+    overflow-y: auto;
+    padding: 35px 20px;
+}
+
+.gallery-modal.active {
+    display: block;
+}
+
+.gallery-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.gallery-header h2 {
+    color: var(--accent2);
+    font-size: clamp(1.5rem,4vw,2.3rem);
+}
+
+.close-gallery {
+    width: 45px;
+    height: 45px;
+    border: 1px solid var(--line);
+    background: white;
+    color: var(--text);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.close-gallery:hover {
+    background: var(--accent);
+    color: white;
+}
+
+/* No frames, captions or category divisions */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    width: 100%;
+    overflow: hidden;
+    background: transparent;
+    border: none;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    display: block;
+    cursor: zoom-in;
+    transition: .3s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.02);
+}
+
+/* ENLARGED PHOTO */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 700;
+    background: rgba(25,20,38,.97);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 95%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+/* EDUCATION */
+
+.edu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 22px;
+    margin-top: 22px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--bg2);
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: clamp(2rem,5vw,3.2rem);
+    margin-bottom: 16px;
+}
+
+.contact p {
+    color: var(--muted);
+    max-width: 540px;
+    margin: 0 auto 34px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.contact-links a {
+    padding: 12px 24px;
+    border: 1px solid var(--line);
+    border-radius: 50px;
+    font-size: .9rem;
+    color: var(--muted);
+    transition: .25s;
+}
+
+.contact-links a:hover {
+    border-color: var(--accent);
+    color: var(--accent2);
+}
+
+footer {
+    padding: 28px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    border-top: 1px solid var(--line);
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: .8s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: none;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+
+    .hero-grid,
+    .about-grid,
+    .edu-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grid3,
+    .projects-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .stats {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .photo {
+        max-width: 350px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .nav-links {
+        gap: 14px;
+        overflow-x: auto;
+        max-width: 75%;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    .nav-links a {
+        font-size: .75rem;
+    }
+}
+
+@media(max-width:550px) {
+
+    .projects-grid,
+    .gallery-grid,
+    .grid3 {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .gallery-item img {
+        height: 280px;
+    }
+
+    .gallery-modal {
+        padding: 20px 14px;
+    }
+
+    .project-cover {
+        height: 240px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+<div class="container nav-inner">
+
+<a href="#home" class="logo">Sodsi<span>.</span>Raj</a>
+
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#expertise">Expertise</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#work">Work</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#" class="cv-link">Download CV</a></li>
+</ul>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-grid">
+
+<div>
+
+<span class="eyebrow">Strategic &amp; Political Communication</span>
+
+<h1>Shaping narratives that <em>move people</em>.</h1>
+
+<p>
+Journalism graduate and M.A. scholar at IIMC Dhenkanal with 1.5+ years of experience in research, communication strategy, campaign coordination and stakeholder management. Passionate about political consulting, public policy and governance.
+</p>
+
+<div class="btns">
+<a href="#work" class="btn primary">View My Work</a>
+<a href="#contact" class="btn ghost">Get in Touch</a>
+<a href="#" class="btn ghost cv-link">⬇ Download CV</a>
+</div>
+
+</div>
+
+<div class="photo">
+
+<img
+src="file:///C:/Users/aruna/OneDrive/Desktop/sodsi/Sodsi%20Raj.jpeg"
+alt="Portrait of Sodsi Raj"
+onerror="this.style.display='none';this.parentElement.classList.add('photo-missing');">
+
+<span class="photo-fallback">Photo unavailable. Check the image location.</span>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="stat"><b>1.5+</b><span>Years of Experience</span></div>
+<div class="stat"><b>8+</b><span>Clients Served</span></div>
+<div class="stat"><b>10+</b><span>Content Shoots</span></div>
+<div class="stat"><b>4+</b><span>Brand Launches &amp; Events</span></div>
+
+</div>
+
+</div>
+</header>
+
+<!-- ABOUT -->
+
+<section class="about reveal" id="about">
+
+<div class="container about-grid">
+
+<div>
+
+<span class="eyebrow">About Me</span>
+
+<h2 class="section-title">Where journalism meets strategy.</h2>
+
+<p>
+I am a journalism graduate from the University of Delhi, now pursuing an M.A. in Media and Communication Governance at the Indian Institute of Mass Communication (IIMC), Dhenkanal.
+</p>
+
+<p>
+My work spans research, content development, campaign planning and client relationship management. I have progressed from graphic designer to Visual Director and Board Member at Aura Circle Agency, and I now work as an independent brand communication consultant.
+</p>
+
+<p>
+My long-term interest lies in political consulting, public affairs and electoral strategy, where research-led communication shapes public conversation.
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>Areas of Interest</h3>
+
+<div class="tags">
+<span class="tag">Political Consulting</span>
+<span class="tag">Public Policy</span>
+<span class="tag">Governance</span>
+<span class="tag">Political Communication</span>
+<span class="tag">Electoral Strategy</span>
+<span class="tag">Public Affairs</span>
+<span class="tag">Campaign Management</span>
+<span class="tag">Media &amp; Politics</span>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- EXPERTISE -->
+
+<section id="expertise" class="reveal">
+
+<div class="container">
+
+<span class="eyebrow">Expertise</span>
+
+<h2 class="section-title">What I bring to the table</h2>
+
+<p class="section-sub">
+A blend of research rigour, creative direction and hands-on campaign execution.
+</p>
+
+<div class="grid3">
+
+<div class="card">
+<div class="ico">🏛️</div>
+<h3>Political Communication</h3>
+<p>Public affairs, public image management and message development grounded in audience research.</p>
+</div>
+
+<div class="card">
+<div class="ico">🔍</div>
+<h3>Research &amp; Analysis</h3>
+<p>Information analysis, fact-checking, report writing and documentation to support credible communication.</p>
+</div>
+
+<div class="card">
+<div class="ico">📣</div>
+<h3>Strategic Communication</h3>
+<p>Communication plans, content strategies and campaign concepts aligned with organisational goals.</p>
+</div>
+
+<div class="card">
+<div class="ico">🤝</div>
+<h3>Stakeholder Engagement</h3>
+<p>End-to-end client relationship management as a primary point of contact.</p>
+</div>
+
+<div class="card">
+<div class="ico">🎬</div>
+<h3>Campaign Coordination</h3>
+<p>Leading cross-functional teams across content shoots, brand launches and community events.</p>
+</div>
+
+<div class="card">
+<div class="ico">📰</div>
+<h3>Media Relations</h3>
+<p>Press release writing and event coverage, with work published in newspapers.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="exp reveal" id="experience">
+
+<div class="container">
+
+<span class="eyebrow">Experience</span>
+
+<h2 class="section-title">Professional journey</h2>
+
+<p class="section-sub">Roles across foundations, agencies and independent consulting.</p>
+
+<div class="timeline">
+
+<div class="job">
+
+<span class="date">13 Nov 2026 – 20 Nov 2026</span>
+
+<h3>Intern</h3>
+
+<div class="org">Tata Steel Foundation</div>
+
+<ul>
+<li>Covered Samvaad, the flagship tribal conclave of Tata Steel Foundation.</li>
+<li>Documented the Rhythms of the Earth (ROTE) segment of the programme.</li>
+<li>Documented 20+ tribal instruments from across the country.</li>
+<li>Wrote press releases that were published in various newspapers.</li>
+</ul>
+
+</div>
+
+<div class="job">
+
+<span class="date">Jul 2026 – Oct 2026</span>
+
+<h3>Independent Brand Communication Consultant</h3>
+
+<div class="org">Freelance · Client: Kanika Bakers</div>
+
+<ul>
+<li>Managed end-to-end digital communication and social media strategy.</li>
+<li>Built audience-oriented content plans and monthly communication calendars.</li>
+<li>Researched content trends and aligned strategy with business objectives.</li>
+<li>Monitored performance and analysed engagement to improve outcomes.</li>
+<li>Worked directly with the business owner to strengthen brand visibility.</li>
+</ul>
+
+</div>
+
+<div class="job">
+
+<span class="date">Jan 2025 – Aug 2026</span>
+
+<h3>Visual Director · Board Member · Client Relations</h3>
+
+<div class="org">Aura Circle Agency</div>
+
+<ul>
+<li>Progressed from Graphic Designer to Visual Director and Board Member, contributing to strategy, creative direction and decision-making.</li>
+<li>Primary point of contact for four active personal branding clients.</li>
+<li>Developed communication plans, content strategies and campaign concepts for 8+ clients across industries.</li>
+<li>Executed 10+ content shoots and coordinated 4+ brand launches and community events.</li>
+<li>Contributed to public image development through social media campaigns and visual storytelling.</li>
+</ul>
+
+</div>
+
+<div class="job">
+
+<span class="date">May 2024 – Jul 2024</span>
+
+<h3>Content Writing Intern</h3>
+
+<div class="org">Unick Designs</div>
+
+<ul>
+<li>Researched industry topics and produced articles and website content.</li>
+<li>Fact-checked, edited and verified content for accuracy and credibility.</li>
+<li>Collaborated with editorial teams on research-based materials.</li>
+</ul>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROJECTS AND CAMPAIGNS -->
+
+<section class="work reveal" id="work">
+
+<div class="container">
+
+<span class="eyebrow">Selected Work</span>
+
+<h2 class="section-title">Projects &amp; Campaigns</h2>
+
+<p class="section-sub">A visual collection of my work and projects.</p>
+
+<div class="projects-grid">
+
+<!-- PROJECT 1 -->
+
+<div class="project-card" onclick="openGallery(0)">
+
+<div class="project-cover">
+<img src="images/projects/personal-branding/cover.jpg" alt="Project 1">
+</div>
+
+<div class="project-body">
+<h3>Strategic Communication Campaigns</h3>
+</div>
+
+</div>
+
+<!-- PROJECT 2 -->
+
+<div class="project-card" onclick="openGallery(1)">
+
+<div class="project-cover">
+<img src="file:///C:/Users/aruna/OneDrive/Desktop/sodsi/%231d394aCOCO.png" alt="Kanika Bakers">
+</div>
+
+<div class="project-body">
+<h3>Kanika Bakers</h3>
+</div>
+
+</div>
+
+<!-- PROJECT 3 -->
+
+<div class="project-card" onclick="openGallery(2)">
+
+<div class="project-cover">
+<img src="images/projects/aura-events/cover.jpg" alt="Aura Circle Events">
+</div>
+
+<div class="project-body">
+<h3>Aura Circle Community Events</h3>
+</div>
+
+</div>
+
+<!-- PROJECT 4 -->
+
+<div class="project-card" onclick="openGallery(3)">
+
+<div class="project-cover">
+<img src="images/projects/samvaad/cover.jpg" alt="Samvaad">
+</div>
+
+<div class="project-body">
+<h3>Samvaad · Tata Steel Foundation</h3>
+</div>
+
+</div>
+
+<!-- PROJECT 5 -->
+
+<div class="project-card" onclick="openGallery(4)">
+
+<div class="project-cover">
+<img src="images/projects/brand-shoots/cover.jpg" alt="Brand Shoots">
+</div>
+
+<div class="project-body">
+<h3>Brand Shoots &amp; Visual Storytelling</h3>
+</div>
+
+</div>
+
+<!-- PROJECT 6 -->
+
+<div class="project-card" onclick="openGallery(5)">
+
+<div class="project-cover">
+<img src="images/projects/research-articles/cover.jpg" alt="Research Articles">
+</div>
+
+<div class="project-body">
+<h3>Research-Based Articles</h3>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GALLERY MODAL -->
+
+<div class="gallery-modal" id="galleryModal">
+
+<div class="gallery-container">
+
+<div class="gallery-header">
+
+<h2 id="galleryTitle">Project Gallery</h2>
+
+<button class="close-gallery" onclick="closeGallery()" aria-label="Close gallery">×</button>
+
+</div>
+
+<div class="gallery-grid" id="galleryGrid"></div>
+
+</div>
+</div>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+
+<button class="lightbox-close" aria-label="Close image">×</button>
+
+<img id="lightboxImage" src="" alt="Project photograph">
+
+</div>
+
+<!-- EDUCATION -->
+
+<section class="reveal" id="education" style="background:var(--bg2)">
+
+<div class="container">
+
+<span class="eyebrow">Education &amp; Skills</span>
+
+<h2 class="section-title">Academic foundation</h2>
+
+<div class="edu-grid" style="margin-top:34px">
+
+<div class="card">
+<h3>M.A. Media &amp; Communication Governance</h3>
+<p>Indian Institute of Mass Communication (IIMC), Dhenkanal</p>
+<p style="color:var(--accent2)">Expected 2028</p>
+</div>
+
+<div class="card">
+<h3>B.A. (Hons.) Journalism</h3>
+<p>Institute of Home Economics, University of Delhi</p>
+<p style="color:var(--accent2)">2023 – 2026</p>
+</div>
+
+</div>
+
+<div class="skills-grid">
+
+<div class="box">
+
+<h3>Core Competencies</h3>
+
+<div class="tags">
+<span class="tag">Public Affairs</span>
+<span class="tag">Research &amp; Analysis</span>
+<span class="tag">Strategic Communication</span>
+<span class="tag">Stakeholder Engagement</span>
+<span class="tag">Campaign Planning</span>
+<span class="tag">Public Image Management</span>
+<span class="tag">Media Relations</span>
+<span class="tag">Report Writing</span>
+<span class="tag">Fact-Checking</span>
+<span class="tag">Client Relations</span>
+<span class="tag">Team Leadership</span>
+</div>
+
+</div>
+
+<div class="box">
+
+<h3>Tools</h3>
+
+<div class="tags">
+<span class="tag">Microsoft Office</span>
+<span class="tag">Canva</span>
+<span class="tag">Meta Business Suite</span>
+<span class="tag">ChatGPT</span>
+<span class="tag">Claude</span>
+<span class="tag">VN Video Editor</span>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact reveal" id="contact">
+
+<div class="container">
+
+<span class="eyebrow">Contact</span>
+
+<h2>Let's work together.</h2>
+
+<p>
+Open to internships, fellowships and collaborations in political consulting, public affairs, policy communication and brand strategy.
+</p>
+
+<div class="btns" style="justify-content:center">
+<a class="btn primary" id="emailBtn" href="mailto:sodsiraj@gmail.com">✉️ Email Me</a>
+<a class="btn ghost cv-link" href="#">⬇ Download CV</a>
+</div>
+
+<div class="contact-links">
+
+<a href="tel:+917209653911">📞 +91 72096 53911</a>
+
+<a href="https://linkedin.com/in/sodsi-raj-37b682255" target="_blank" rel="noopener">LinkedIn</a>
+
+<a href="#">📍 Odisha, India</a>
+
+</div>
+</div>
+</section>
+
+<footer>
+© <span id="yr"></span> Sodsi Raj. All rights reserved.
+</footer>
+
+<script>
+
+/* CV DOWNLOAD - the resume PDF is stored inside this file */
+
+const CV_DATA = "data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL3NvZHNpLXJhai0zN2I2ODIyNTUvKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDM0NS43MzgzIDc2NS4yODk4IDUxMy44MDEzIDc3Ny44ODk4IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago1IDAgb2JqCjw8Ci9Bbm5vdHMgWyA0IDAgUiBdIC9Db250ZW50cyA5IDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDggMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIAogIC9UcmFucyA8PAoKPj4gL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA4IDAgUiAvVHlwZSAvQ2F0YWxvZwo+PgplbmRvYmoKNyAwIG9iago8PAovQXV0aG9yIChTb2RzaSBSYWopIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMjkxOTQzMzkrMDUnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMjkxOTQzMzkrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKFNvZHNpIFJhaiAtIENWKSAvVHJhcHBlZCAvRmFsc2UKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0NvdW50IDEgL0tpZHMgWyA1IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKOSAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAyNjEwCj4+CnN0cmVhbQpHYXVgVTlsbyZLJyMiMERvTU86NCRxWWxuQmwuInUta2pXQjhdZ0MkcSNaKyEkOERnIiEpU05QcjhYW1RJWV5tOGcoZVBHKFJLISQ1ZWtwUz9UNFZYSS4vOnU1QToxPFolUj0mITxhUHNmK0BTZSpcOU9tRkYhVDM9Y2JsJCVxJUA6SERBbDQiPmkuOWxjYVBwVzssXmcjc2wrLCYhZE83XSpdXHVmcWxSNC9lajc3PzRbVDppNTc9JWYmR2g0MG5dO3RMR3VJOCRIbW9ia1AwVm1vJ0ZdLzU+VXRvb1htSyNwWCw7IzJtZiZ0SUJQVHJGZ0VCR1kzMHRPVFI8cV1AanFKNmVrTypUTDl0QTksIkNKa2hNcVtUTEFsRHRyVSlXTmh1VTNEMWZOSyReWjB1JG1TVENmIjFXO1NTO0RUT1InP1U8YTJDKDZCTGUyZ1NhTEdTKGtsRDU/ZkYsKFc+OE88PkNmZE1Ca1lFMThJW0YnSl1nalRHKCtLaT5xQlNIVD9dWzxpcSlqOXE+PmBdaFkiTDdTbVVwSiVILHVEISRDY0trTzZgTXFeJGdNXEVlamRyVyU/KFlrVzQvXy5fYlw6Qy8zOlxsbVtAJGt1aVlJPzpFQEtKVC9hWEBTUWdLPFMoODo3Nm9oI2U5VFI0Xlw+b2QzYVsqI1VWO3U7U2FiOTlGPyJ0R0drV1YnUy4pVClwRDIvP21gNmgtOGMnTD5xals7LTxkI21FN15RJ1hzXEYzZzJPU2dFREhfckQ+OyxwInAyIi4oQTo6YCMuWHM5Xi4kI2ZEU3VaK2U0OjswWnA+WCIlKiI2bFMnXkhzRDRqY0QnRiNjOitkXnBkS2tVVzhhZDAvNSEwcEdOOU90RDFHaFM3K2dkaUtbSnFPQ0JVT0MlNFI0dFI5KWlUPCg7SENOcE5zIS1ZS11QLitEJ2BoTDs4Vl5sM291KlFcLi4yN2A+SmpWK2wwVU4vZFo7XG9uQjAubzY4OSU5cGo/XTAnI1FfPC5sJ0RwS2VHY0RnL0JgZmpOMFY7QjpnNkg/KGc2X1ckWDBhLGMtKi4xWlg1X0tnXXNdPWdoQDdrazNyRGV0JWdHWSkjdCx0R1FDYyVURGZIamFnYlxnUE8/aGUkdSZCNjpVazsvIzdlXzVuIithUEdhYj8idSEhQD91dWxpT1k3SixCJiVdX2dfYVY0S2VjNU84Z1Y/al0yV2BrZGQqYDk5aiUuNThUIkEyOkhFMGo+Q3VNa1tnU3U4dF03PVJhLEdyb1xQRk9OYSZKVlokUkVCLHUqYjdETSc7LnJERE1HP0ByL0FFWk86MlYyRC9wY0NccGpVbz0vcDo1JFxOYzxBcjwiUFBRZy9FN3IjbnFNITMidCVMI1E6TVlgTGE1O2VJQVJlSUAuXWhwbzpGVkRGdCJgaEZaP1FCPERxI0pKWGM+JD1ca0ZzWXAzO0tMOzY2WFI2W2xfT1lVRTJnQ1d1VUclaStfMXI7LnVxI2smLEtHKC1vMUskKHNrUkNuVyx0SW9ScVZVJmxIb0NwW1I1VCE5czFlPiQ1OSloYFp0RkNJTipqQCYvO1lPUzBTZ15PQTFGPVRMamklPz5xPiwqIz05THJhVzYlYDM0Tz1hI1cxYnNNXidiU2JhKkhwXGotZUJoJChdaT5DM3JfYnQybFtgXyNvc2ZPZmRLLzRkJmssXGpwcV4/LV1MSmQvIiYuVmlYXFBGWlJPb2MvM05rXiciJF4hMjdCVHRebGluS0tAVSQ5USxHK2UqRURBczlgRV9ZdVBBYiYkIj0yODw5aG4oclQ3MyVKZWwtcjIoJyVaKy1qQWpfNnJBa2lSRWcqakcxTDoqMTlrbWJSc1U8X25uQWtJZm8nLCxKbywtTVwpRzliXm5xSmReS0E/dUxRInMuZTxxW05OSUsmJSpNK1NWZ1ZYXydlbionLyUrYnFnJ2dsVE05Iz9fPmZrSmczTW1GYz5bW0xgZy5dMVQrL04yVStoOSNgJEBrbTooJTdCJVRnXUhCV1EpNlM/aDlSbC5IZSptSC8kPHAwOi5bImFMMU5EVl8kKU1LQlhgbDxEa2A8WmZBKkdOUS0+N3VjLEIjRj9qWnIrXDs2cSQ5T15xbGRXck1vczNAblIhbig2b2hSZ2BdJypPQi5NTDdLUTVrOG0zMCwlQCU1YEpePGY6ZkI+Ry1iNSFsRzxuUmhaaVZWdDBBNS1pPm9ROW4nVFpWOUUlLTNdZlUlOzNBNjRvW3IkPFQ8TGZKMVdPTiYuZVlLXFtaXlhCQyFcM1tHYXU/LmAmayInZUJrLC5QWCdLclF1Kl9mLGJpRTFTTlwnO2QwSjMwLXFgSUQlcCwoQ3A+aEpiKF5JTC5jWG9PNE5CcUdIImRtQHRpWFplMkBWWFlLMW4pLXNXS1lFTHNbPVo+Pyw0RkNmKWRgRSZyWVkzZDArYEMpRUlXJEFyc1grUlpTS3VDMjlrLyZRYDBMRW89UEc0NlA0MUAuQVRfa1xZSW0lV1Y8JzBERylSYk1MNy4iRDVSNHUnWj46cDE9WWEsWEkxMCRUPDZiNV5fL0s6LCkvUSgjMzlYaEEiXURHQ1NpPTcyYUVuamBdTS1vJDpAT1hlWjI6TFpKP2B0OEhdZyIidUpYQU5LaUldZFhhUDRMZWVOOk4qZ2xONE8uQiY7UkBIRlhbOnUnZDA3ayxAaC9VMjAvLVFJaUQydVpnSmUuJCZdRlhoJyo0Q0Y2ciksajUxSCJzPFY1VUdUKCx1bmhYMlpNWnNnMDpZMUwkVFBQWz87W1tRc20vY1NmaE1zSV1dSiZjIVdwTnBocFpMaGFoSDo1ZFdqWG1xcG88MyhYOzBALkFvNk5uRk8mU2thV146dT1jbDRqbzdRRUR0WWMwbT1kTjJHMGs6aycuZSw6P1g+JUBWcXBwKXMkb0dRT0xLZVBsM0JXQVQ/YW5oamNyV2I1PGUtXiFHRyRyTTRtOnA8V2glWUQ3U1pDW1FhXm47Pz0vRUAzKi08I2A0TSxJYFZEUF0paEc7SlAjbykrSm0oWlohQSViZ291bk88Jk9TQ0o/NjhXQkk7Vl07ZjgocDoiJjEoIW49YzAsVkgtbltWOktDK21nY0MtKUQyWzhlNHNbViIoMz5zXmxGMFNCYFRQYnM+Ykk5KGInVVpXJilfPEJEVkRjMW0vN2JQRlhWQ0ZOZCoyPjtySCs6Zl1YQFA3cD0qbWs0JSwrZFQ4RXVqVEpRaXE0ZSNoLWxvKDFwaTNQNSs6XUxCOy02OWZyMSglZDU2M3FZYDtTIV1Ya18/WkhXaF1mSXIkMm5obUxwdSxjIyxSQyhUXVorbkdpJjBZTkRZREdNdTw6Y1o/T3BzPm1mdVRdbispUT9GPTx0SVtGRiJLbklDPHIpKVIvbk09LUUzO1FvLSNaRTQsOUdsO3NnQl91JFp1KjxuJUA+LXBsbSo/K3Fcc2RqIlJIfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyMSAwMDAwMCBuIAowMDAwMDAwNzQyIDAwMDAwIG4gCjAwMDAwMDA4MTAgMDAwMDAgbiAKMDAwMDAwMTA4NyAwMDAwMCBuIAowMDAwMDAxMTQ2IDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDZhYTQ1OGFkOWI1MzI1NmViZTRkMWYzMjFhZDQxNzY2Pjw2YWE0NThhZDliNTMyNTZlYmU0ZDFmMzIxYWQ0MTc2Nj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNyAwIFIKL1Jvb3QgNiAwIFIKL1NpemUgMTAKPj4Kc3RhcnR4cmVmCjM4NDcKJSVFT0YK";
+
+document.querySelectorAll(".cv-link").forEach(link => {
+
+    link.href = CV_DATA;
+
+    link.download = "Sodsi_Raj_Resume.pdf";
+
+});
+
+
+/* EMAIL - Gmail compose on computers, mail app on phones */
+
+if (!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+
+    const emailBtn = document.getElementById("emailBtn");
+
+    emailBtn.href = "https://mail.google.com/mail/?view=cm&fs=1&to=sodsiraj@gmail.com";
+
+    emailBtn.target = "_blank";
+
+    emailBtn.rel = "noopener";
+
+}
+
+
+/* PHOTO FOLDER ON THE COMPUTER */
+
+const SODSI_FOLDER = "file:///C:/Users/aruna/OneDrive/Desktop/sodsi/";
+
+/* Tried in this order when a photo name has no extension */
+
+const EXTENSIONS = [".png", ".jpg", ".jpeg", ".webp", ".jfif"];
+
+
+/* PROJECT PHOTO GALLERIES */
+
+const projects = [
+
+{
+title: "Strategic Communication Campaigns",
+photos: [
+"images/projects/personal-branding/cover.jpg",
+"images/projects/personal-branding/photo1.jpg",
+"images/projects/personal-branding/photo2.jpg"
+]
+},
+
+{
+title: "Kanika Bakers",
+folder: SODSI_FOLDER,
+photos: [
+"#1d394aCOCO.png",
+"#1d394aMOJ",
+"#1d394aTEA",
+"78965",
+"752221",
+"788522",
+"75563655",
+"66666666666666666666666",
+"Black White Minimal Modern Simple Clean The Bakery Instagram Posth",
+"Black White Minimal Modern Simple Clean The Bakery Instagram Postnn",
+"jjjj",
+"WhatsApp Image 2026-07-21 at 10.04.57 PM",
+"WhatsApp Image 2026-07-21 at 10.04.58 PM",
+"WhatsApp Image 2026-07-21 at 10.04.59 PM"
+]
+},
+
+{
+title: "Aura Circle Community Events",
+photos: [
+"images/projects/aura-events/cover.jpg",
+"images/projects/aura-events/photo1.jpg",
+"images/projects/aura-events/photo2.jpg"
+]
+},
+
+{
+title: "Samvaad · Tata Steel Foundation",
+photos: [
+"images/projects/samvaad/cover.jpg",
+"images/projects/samvaad/photo1.jpg",
+"images/projects/samvaad/photo2.jpg",
+"images/projects/samvaad/photo3.jpg"
+]
+},
+
+{
+title: "Brand Shoots & Visual Storytelling",
+photos: [
+"images/projects/brand-shoots/cover.jpg",
+"images/projects/brand-shoots/photo1.jpg",
+"images/projects/brand-shoots/photo2.jpg"
+]
+},
+
+{
+title: "Research-Based Articles",
+photos: [
+"images/projects/research-articles/cover.jpg",
+"images/projects/research-articles/photo1.jpg",
+"images/projects/research-articles/photo2.jpg"
+]
+}
+
+];
+
+
+/* OPEN GALLERY - PHOTOS ONLY */
+
+function openGallery(index) {
+
+    const project = projects[index];
+
+    document.getElementById("galleryTitle").textContent = project.title;
+
+    const galleryGrid = document.getElementById("galleryGrid");
+
+    galleryGrid.innerHTML = "";
+
+    project.photos.forEach(photo => {
+
+        const item = document.createElement("div");
+
+        item.className = "gallery-item";
+
+        const img = document.createElement("img");
+
+        /* encodeURIComponent makes "#" and spaces work in file names */
+
+        const path = project.folder
+            ? project.folder + encodeURIComponent(photo)
+            : photo;
+
+        const hasExtension = /\.(png|jpe?g|webp|jfif|gif)$/i.test(photo);
+
+        const options = hasExtension
+            ? [path]
+            : EXTENSIONS.map(ext => path + ext);
+
+        let attempt = 0;
+
+        img.alt = "Project photograph";
+
+        img.onclick = function() {
+            openLightbox(img.src);
+        };
+
+        img.onerror = function() {
+
+            attempt++;
+
+            if (attempt < options.length) {
+                img.src = options[attempt];
+            } else {
+                item.remove();
+            }
+
+        };
+
+        img.src = options[0];
+
+        item.appendChild(img);
+
+        galleryGrid.appendChild(item);
+
+    });
+
+    document.getElementById("galleryModal").classList.add("active");
+
+    document.getElementById("galleryModal").scrollTop = 0;
+
+    document.body.style.overflow = "hidden";
+
+}
+
+
+/* CLOSE GALLERY */
+
+function closeGallery() {
+
+    document.getElementById("galleryModal").classList.remove("active");
+
+    document.body.style.overflow = "";
+
+}
+
+
+/* ENLARGE IMAGE */
+
+function openLightbox(src) {
+
+    const lightbox = document.getElementById("lightbox");
+
+    document.getElementById("lightboxImage").src = src;
+
+    lightbox.classList.add("active");
+
+}
+
+
+/* CLOSE ENLARGED IMAGE */
+
+function closeLightbox() {
+
+    document.getElementById("lightbox").classList.remove("active");
+
+}
+
+
+/* KEYBOARD ESCAPE */
+
+document.addEventListener("keydown", function(e) {
+
+    if (e.key === "Escape") {
+
+        closeLightbox();
+
+        closeGallery();
+
+    }
+
+});
+
+
+/* CLICK OUTSIDE GALLERY */
+
+document.getElementById("galleryModal").addEventListener("click", function(e) {
+
+    if (e.target === this) {
+
+        closeGallery();
+
+    }
+
+});
+
+
+/* FOOTER YEAR */
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+
+/* SCROLL ANIMATION */
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("show");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {threshold: .1});
+
+
+document.querySelectorAll(".reveal").forEach(el => {
+
+    observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
